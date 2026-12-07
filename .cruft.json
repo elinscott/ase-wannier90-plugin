@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/cthoyt/cookiecutter-snekpack",
-  "commit": "dbf60b8e03b108c7a4f2c6bdaa53a769c63d4d1c",
+  "commit": "901231f8afda58ee421e17f4f509cf1f1aed26ed",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -13,8 +13,11 @@
       "github_organization_name": "elinscott",
       "github_repository_name": "ase-wannier90-plugin",
       "command_line_interface": false,
+      "pre_commit": false,
       "gitlab": false,
       "runner": "tox",
+      "capitulate_to_generative_ai": false,
+      "citation_file": false,
       "__not_charlie": "true",
       "__runner": "tox -e",
       "__runner_uv": "--with tox-uv tox -e",
@@ -23,8 +26,9 @@
       "__runner_install_pip": "python3 -m pip install tox tox-uv",
       "__runner_tests": "py",
       "__gh_slug": "elinscott/ase-wannier90-plugin",
+      "__package_name_dashed": "ase-wannier90-plugin",
       "_template": "https://github.com/cthoyt/cookiecutter-snekpack",
-      "_commit": "dbf60b8e03b108c7a4f2c6bdaa53a769c63d4d1c"
+      "_commit": "901231f8afda58ee421e17f4f509cf1f1aed26ed"
     }
   },
   "directory": null
